@@ -25,8 +25,8 @@ Nel campo informatico il termine _client_ indica una componente che accede ai se
 
 Il _client_ riceve modifiche del codice più sostanziali e viene realizzato con la seguente architettura:
 * main THREAD che stabilisce la connessione e gestisce:
-     1. THREAD per l'invio del messaggio digitato da utente
-     2. THREAD per la ricezione dei messaggi inviati dal server
+1. THREAD per l'invio del messaggio digitato da utente
+2. THREAD per la ricezione dei messaggi inviati dal server
 
 > SERVER
 
