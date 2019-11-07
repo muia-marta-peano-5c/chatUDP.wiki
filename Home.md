@@ -32,6 +32,6 @@ Il _client_ riceve modifiche del codice più sostanziali e viene realizzato con 
 
 Il software _server_, oltre alla gestione logica del sistema, deve implementare tutte le tecniche di gestione degli accessi, allocazione e rilascio delle risorse, condivisione e sicurezza dei dati o delle risorse.
 
-Il _server_ rimane praticamente invariato risptetto a quello visto nell'esercizio del ServerEcho
+Il _server_ rimane praticamente invariato rispetto a quello visto nell'esercizio del ServerEcho
 
 Le differenze sono nell'utilizzo di una struttura dati per memorizzare i client connessi al _server_, usata per poi implementare il broadcast dei messaggi ricevuti a tutti i client connessi
