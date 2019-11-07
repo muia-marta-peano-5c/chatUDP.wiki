@@ -24,7 +24,7 @@ In seguito abbiamo modificato il Client per dare una interfaccia grafica all'ute
 Nel campo informatico il termine _client_ indica una componente che accede ai servizi o alle risorse di un'altra componente, detta _server_. In questo contesto si può quindi parlare di _client_ riferendosi all'hardware o al software.
 
 Il _client_ riceve modifiche del codice più sostanziali e viene realizzato con la seguente architettura:
-* main THREAD che stabilisce la connessione e gestisce:
+main THREAD che stabilisce la connessione e gestisce:
 1. THREAD per l'invio del messaggio digitato da utente
 2. THREAD per la ricezione dei messaggi inviati dal server
 
