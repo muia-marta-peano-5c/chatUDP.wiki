@@ -9,6 +9,16 @@ I concetti per realizzare la CHAT sono:
 1. Il client una volta connesso al server deve rimanere in ascolto perché il server potrebbe inviare messaggi di qualche altro utente in qualsiasi momento;
 2. Il server una volta ricevuto un messaggio da un client/utente deve quindi inoltrarlo a tutti gli utenti connessi alla CHAT;
 
+> COMPOSIZIONE CHAT
+
+Per raggiungere tale scopo sono state usate cinque classi, di cui tre per il client (ChatUDPclient, ReceiveFromServerAndPrint e SendUserInputToServer) e due per il server (ServerUDPEcho, UDPEcho). Ogni classe è stata adattata al sistema multi-threading che permette la comunicazione di più client in un solo server ed ha una funzione particolare:
+
+ChatUDPclient [MAIN]: crea i threads necessari per inviare i messaggi e mostrarli all'utente, e si appoggia alle classi ReceiveFromServerAndPrint e SendUserInputToServer
+ReceiveFromServerAndPrint : si occupa di ricevere i messaggi da parte del server e di convertirli in modo tale da renderli leggibili (quindi li converte da byte a string)
+SendUserInputToServer: permette all'utente di scrivere il messaggio, una volta scritto converte quella stringa in un array di byte dove lo andrà a mettere in un datagramma specificando indirizzo, messaggio da inviare e la porta del server a cui ci si vuole collegare
+ServerUDPEcho [MAIN]: gestisce l'apertura e la chiusura della stanza virtuale aperta dell'host, nella quale vengono visualizzati i messaggi
+UDPEcho: alla ricezione del messaggio memorizza il mittente creandogli un clientID, dove verrà immesso nella lista dei client connessi
+
 > MODIFICHE EFFETTUATE
 
 Avendo capito il codice lo abbiamo modificato:
