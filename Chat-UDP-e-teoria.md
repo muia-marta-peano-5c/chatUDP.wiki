@@ -8,7 +8,7 @@ I concetti per realizzare la CHAT sono:
 
 > COMPOSIZIONE CHAT
 
-Per raggiungere tale scopo sono state usate cinque classi, di cui tre per il client (ChatUDPclient, ReceiveFromServerAndPrint e SendUserInputToServer) e due per il server (ServerUDPEcho, UDPEcho). Ogni classe è stata adattata al sistema multi-threading che permette la comunicazione di più client in un solo server ed ha una funzione particolare:
+Per svolgere l'esercitazione sono state usate cinque classi, di cui tre per il client (ChatUDPclient, ReceiveFromServerAndPrint e SendUserInputToServer) e due per il server (ServerUDPEcho, UDPEcho). Ogni classe è stata adattata al sistema multi-threading che permette la comunicazione di più client in un solo server ed ha una funzione particolare:
 
 * ChatUDPclient: crea i threads necessari per inviare i messaggi e mostrarli all'utente, e si appoggia alle classi ReceiveFromServerAndPrint e SendUserInputToServer
 * ReceiveFromServerAndPrint : si occupa di ricevere i messaggi da parte del server e di convertirli in modo tale da renderli leggibili (quindi li converte da byte a string)
