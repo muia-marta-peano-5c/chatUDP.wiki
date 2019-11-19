@@ -11,7 +11,7 @@
 
 * Gestisco l'eccezione con un try catch. All'interno è presente il ciclo do in cui leggo da tastiera il messaggio utente che vuole inviare con il seguente codice:         
     messaggio = tastiera.nextLine();                             
-Trasformo in array di byte la stringa che voglio inviare, costruisco il datagram (pacchetto UDP) di richiesta specificando indirizzo e porta del server a cui mi voglio collegare e il messaggio da inviare che a questo punto si trova nel buffer.
+* Trasformo in array di byte la stringa che voglio inviare, costruisco il datagram (pacchetto UDP) di richiesta specificando indirizzo e porta del server a cui mi voglio collegare e il messaggio da inviare che a questo punto si trova nel buffer.
 Fatto ciò spedisco il datagram.
 
 
