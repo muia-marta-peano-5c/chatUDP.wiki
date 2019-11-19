@@ -1,6 +1,5 @@
 # CHAT UDP
 
-Abbiamo trasformato il ServerEcho in una CHAT semplice
 
 > CONCETTI REALIZZAZIONE CHAT
 
