@@ -1,6 +1,5 @@
 ## SPIEGAZIONE CODICE
 
-# SendUserInputToServer.java:
 
 * Con il seguente codice creiamo la connessione con il server:                   
     DatagramSocket socket;                     
