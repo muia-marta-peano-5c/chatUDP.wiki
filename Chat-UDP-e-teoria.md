@@ -51,12 +51,12 @@ Alla base della creazione di una chat UDP tra client e server c'è l'utilizzo de
 
 mi permette di gestire al meglio una comunicazione tra un client e un server tramite l'utilizzo di threads. nel codice per usufruire dei threads è necessare "Estendere" la classe,nel quale mi occorrono, alla classe Thread
 
-public class nomeClasse extends Thread
+`public class nomeClasse extends Thread`
 
 grazie a questo codice posso usufruire degli elementi della classe thread e quindi;
 
-Creare un thread: `Thread thread1 = new Thread();
+Creare un thread: `Thread thread1 = new Thread()`;
 
-Eseguire un thread:thread1.start();
+Eseguire un thread:`thread1.start()`;
 
-Interrompere un thread: thread1.stop();
+Interrompere un thread: `thread1.stop()`;
