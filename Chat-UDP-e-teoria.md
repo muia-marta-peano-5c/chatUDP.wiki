@@ -42,3 +42,21 @@ Il software _server_, oltre alla gestione logica del sistema, deve implementare 
 Il _server_ rimane praticamente invariato rispetto a quello visto nell'esercizio del ServerEcho
 
 Le differenze sono nell'utilizzo di una struttura dati per memorizzare i client connessi al _server_, usata per poi implementare il broadcast dei messaggi ricevuti a tutti i client connessi
+
+> SOCKET
+
+Alla base della creazione di una chat UDP tra client e server c'è l'utilizzo dei SOCKET. I socket sono un canale di comunicazione che permette di inviare e ricevere dati tra due o più host. Questo è possibile attraverso una combinazione di IP e PORTA.
+
+> MULTITHREADING
+
+mi permette di gestire al meglio una comunicazione tra un client e un server tramite l'utilizzo di threads. nel codice per usufruire dei threads è necessare "Estendere" la classe,nel quale mi occorrono, alla classe Thread
+
+public class nomeClasse extends Thread
+
+grazie a questo codice posso usufruire degli elementi della classe thread e quindi;
+
+Creare un thread: `Thread thread1 = new Thread();
+
+Eseguire un thread:thread1.start();
+
+Interrompere un thread: thread1.stop();
